@@ -127,3 +127,12 @@ the examples from chapter 1. Access this by doing `(requires "examples")`.
 
 * I wrote a [retrospective](http://norvig.com/Lisp-retro.html) on the book in 2002.
 * There is a nice [Python version](https://github.com/dhconnelly/paip-python) of the code, by Daniel Connelly at Georgia Tech, supervised by Ashok Goel.
+
+
+---
+
+<!-- LARS:START -->
+<a href="https://lpmathiasen.com">
+  <img src="https://carousel.lpmathiasen.com/carousel.svg?slot=14" alt="Lars P. Mathiasen"/>
+</a>
+<!-- LARS:END -->
