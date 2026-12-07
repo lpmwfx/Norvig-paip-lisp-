@@ -1606,3 +1606,12 @@ Originally posed by [Saul Amarel (1968)](bibliography.md#bb0045).
 <a id="fn04-4"></a><sup>[4](#tfn04-4)</sup>
 A footnote in Waldinger 1977 says, "This problem was proposed by Allen Brown.
 Perhaps many children thought of it earlier but did not recognize that it was hard." The problem is named after Gerald Sussman because he popularized it in Sussman 1973.
+
+
+---
+
+<!-- LARS:START -->
+<a href="https://lpmathiasen.com">
+  <img src="https://carousel.lpmathiasen.com/carousel.svg?slot=14" alt="Lars P. Mathiasen"/>
+</a>
+<!-- LARS:END -->
