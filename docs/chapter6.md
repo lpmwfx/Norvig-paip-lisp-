@@ -1759,3 +1759,12 @@ In [chapter 8](chapter8.md) we will see an example where the fog did lift: symbo
 <a id="fn06-5"></a><sup>[5](#tfn06-5)</sup>
 The astute reader will recognize that this graph is not a tree.
 The difference between trees and graphs and the implications for searching will be covered later.
+
+
+---
+
+<!-- LARS:START -->
+<a href="https://lpmathiasen.com">
+  <img src="https://carousel.lpmathiasen.com/carousel.svg?slot=14" alt="Lars P. Mathiasen"/>
+</a>
+<!-- LARS:END -->
