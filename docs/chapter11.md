@@ -1657,3 +1657,12 @@ See exercise 11.12 for an alternative approach.
 
 <a id="fn11-4"></a><sup>[4](#tfn11-4)</sup>
 See the MU-Prolog and NU-Prolog languages ([Naish 1986](bibliography.md#bb0890)).
+
+
+---
+
+<!-- LARS:START -->
+<a href="https://lpmathiasen.com">
+  <img src="https://carousel.lpmathiasen.com/carousel.svg?slot=14" alt="Lars P. Mathiasen"/>
+</a>
+<!-- LARS:END -->
