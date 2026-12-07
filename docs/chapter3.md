@@ -2467,3 +2467,12 @@ In mathematics, a function must associate a unique output value with each input 
 
 <a id="fn03-3"></a><sup>[3](#tfn03-3)</sup>
 A *package* is a symbol table: a mapping between strings and the symbols they name.
+
+
+---
+
+<!-- LARS:START -->
+<a href="https://lpmathiasen.com">
+  <img src="https://carousel.lpmathiasen.com/carousel.svg?slot=14" alt="Lars P. Mathiasen"/>
+</a>
+<!-- LARS:END -->
