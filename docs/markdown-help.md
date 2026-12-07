@@ -63,3 +63,12 @@ Note that these will not work in code blocks.
 We're largely targeting [Github Flavored Markdown,](https://github.github.com/gfm/) but the online version uses [docsify,](https://docsify.js.org/) which uses [marked.](https://github.com/markedjs/marked) 
 
 If you'd like to test the docsify parsing, you can run a local server; look at `scripts/httpd` - there are Ruby and Python variants. 
+
+
+---
+
+<!-- LARS:START -->
+<a href="https://lpmathiasen.com">
+  <img src="https://carousel.lpmathiasen.com/carousel.svg?slot=14" alt="Lars P. Mathiasen"/>
+</a>
+<!-- LARS:END -->
