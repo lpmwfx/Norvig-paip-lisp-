@@ -1239,3 +1239,12 @@ They are known as *packages* in Common Lisp.
 
 <a id="fn01-8"></a><sup>[8](#tfn01-8)</sup>
 Pronounced "see-loss." An alternate pronunciation, "klaus," seems to be losing favor.
+
+
+---
+
+<!-- LARS:START -->
+<a href="https://lpmathiasen.com">
+  <img src="https://carousel.lpmathiasen.com/carousel.svg?slot=14" alt="Lars P. Mathiasen"/>
+</a>
+<!-- LARS:END -->
