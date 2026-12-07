@@ -1282,3 +1282,12 @@ The fix is to `gensym` symbols that are guaranteed to be unique.
 
 <a id="fn20-1"></a><sup>[1](#tfn20-1)</sup>
 The asterisk at the start of a sentence is the standard linguistic notation for an utterance that is ungrammatical or otherwise ill-formed.
+
+
+---
+
+<!-- LARS:START -->
+<a href="https://lpmathiasen.com">
+  <img src="https://carousel.lpmathiasen.com/carousel.svg?slot=14" alt="Lars P. Mathiasen"/>
+</a>
+<!-- LARS:END -->
