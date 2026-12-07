@@ -16,3 +16,12 @@ This is a snapshot of the text in the Github repo as of `2022-04-09`.
 This is a work in progress.
 
 Copyright 2022.
+
+
+---
+
+<!-- LARS:START -->
+<a href="https://lpmathiasen.com">
+  <img src="https://carousel.lpmathiasen.com/carousel.svg?slot=14" alt="Lars P. Mathiasen"/>
+</a>
+<!-- LARS:END -->
