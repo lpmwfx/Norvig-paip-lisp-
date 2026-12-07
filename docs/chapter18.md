@@ -2286,3 +2286,12 @@ Gameboard design @ 1974 CBS Inc.
 <a id="fn18-3"></a><sup>[3](#tfn18-3)</sup>
 Remember, when a constant is redefined, it may be necessary to recompile any functions that use the constant.
 
+
+
+---
+
+<!-- LARS:START -->
+<a href="https://lpmathiasen.com">
+  <img src="https://carousel.lpmathiasen.com/carousel.svg?slot=14" alt="Lars P. Mathiasen"/>
+</a>
+<!-- LARS:END -->
