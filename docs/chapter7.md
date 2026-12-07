@@ -770,3 +770,12 @@ The function `find-one-unknown` has four cases: (1) If we have already found two
 
 <a id="fn07-1"></a><sup>[1](#tfn07-1)</sup>
 Page 316 of *Common Lisp the Language* says, "Because a constructor of this type operates By Order of Arguments, it is sometimes known as a BOA constructor."
+
+
+---
+
+<!-- LARS:START -->
+<a href="https://lpmathiasen.com">
+  <img src="https://carousel.lpmathiasen.com/carousel.svg?slot=14" alt="Lars P. Mathiasen"/>
+</a>
+<!-- LARS:END -->
