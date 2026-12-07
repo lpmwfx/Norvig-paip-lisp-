@@ -1497,3 +1497,12 @@ Contrast this to "The truck, which has 4-wheel drive, costs $5000." Here the rel
 (and (the ?x (truck ?x))
       (4-wheel-drive ?x) (costs ?x $5000))
 ```
+
+
+---
+
+<!-- LARS:START -->
+<a href="https://lpmathiasen.com">
+  <img src="https://carousel.lpmathiasen.com/carousel.svg?slot=14" alt="Lars P. Mathiasen"/>
+</a>
+<!-- LARS:END -->
