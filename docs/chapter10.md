@@ -1388,3 +1388,12 @@ Next, show how *sorted lists* can be used to implement sets, and compare the ope
 <a id="fn10-1"></a><sup>[1](#tfn10-1)</sup>
 These are all done with safety 0 and speed 3.
 
+
+
+---
+
+<!-- LARS:START -->
+<a href="https://lpmathiasen.com">
+  <img src="https://carousel.lpmathiasen.com/carousel.svg?slot=14" alt="Lars P. Mathiasen"/>
+</a>
+<!-- LARS:END -->
