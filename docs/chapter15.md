@@ -881,3 +881,12 @@ We'll pursue a slightly different approach here.
 <a id="fn15-2"></a><sup>[2](#tfn15-2)</sup>
 Note: systems that use `"`cdr-coding`"` take about the same space for lists that are allocated all at once as for vectors.
 But cdr-coding is losing favor as RISC chips replace microcoded processors.
+
+
+---
+
+<!-- LARS:START -->
+<a href="https://lpmathiasen.com">
+  <img src="https://carousel.lpmathiasen.com/carousel.svg?slot=14" alt="Lars P. Mathiasen"/>
+</a>
+<!-- LARS:END -->
