@@ -952,3 +952,12 @@ The following includes most of Weizenbaum's rules:
 
 <a id="fn05-1"></a><sup>[1](#tfn05-1)</sup>
 The difference is that `simple-equal` does not handle strings.
+
+
+---
+
+<!-- LARS:START -->
+<a href="https://lpmathiasen.com">
+  <img src="https://carousel.lpmathiasen.com/carousel.svg?slot=14" alt="Lars P. Mathiasen"/>
+</a>
+<!-- LARS:END -->
