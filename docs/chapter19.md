@@ -1184,3 +1184,12 @@ The number of parses of sentences of this kind is the same as the number of brac
 The resulting sequence (1, 2, 5, 14, 42, ...) is known as the Catalan Numbers.
 This kind of ambiguity is discussed by [Church and Patil (1982)](bibliography.md#bb0200) in their article *Coping with Syntactic Ambiguity, or How to Put the Block in the Box on the Table.*
 
+
+
+---
+
+<!-- LARS:START -->
+<a href="https://lpmathiasen.com">
+  <img src="https://carousel.lpmathiasen.com/carousel.svg?slot=14" alt="Lars P. Mathiasen"/>
+</a>
+<!-- LARS:END -->
