@@ -1905,3 +1905,12 @@ Now figure out how to find all the nlists that an item is indexed under.
 
 <a id="fn14-1"></a><sup>[1](#tfn14-1)</sup>
 A commentary on this paper appears in [Elcock and Hoddinott 1986](bibliography.md#bb0360).
+
+
+---
+
+<!-- LARS:START -->
+<a href="https://lpmathiasen.com">
+  <img src="https://carousel.lpmathiasen.com/carousel.svg?slot=14" alt="Lars P. Mathiasen"/>
+</a>
+<!-- LARS:END -->
