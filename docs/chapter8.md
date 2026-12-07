@@ -986,3 +986,12 @@ The cynical have claimed that MAC really stood for Man Against Computer.
 
 <a id="fn08-2"></a><sup>[2](#tfn08-2)</sup>
 The term antiderivative is more correct, because of branch point problems.
+
+
+---
+
+<!-- LARS:START -->
+<a href="https://lpmathiasen.com">
+  <img src="https://carousel.lpmathiasen.com/carousel.svg?slot=14" alt="Lars P. Mathiasen"/>
+</a>
+<!-- LARS:END -->
