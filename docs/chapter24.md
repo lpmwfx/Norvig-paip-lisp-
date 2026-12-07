@@ -1344,3 +1344,12 @@ Or in the user package in non-ANSI systems.
 
 <a id="fn24-2"></a><sup>[2](#tfn24-2)</sup>
 As was noted before, the proper way to do this is to proclaim `square` as an inline function, not a macro, but please bear with the example.
+
+
+---
+
+<!-- LARS:START -->
+<a href="https://lpmathiasen.com">
+  <img src="https://carousel.lpmathiasen.com/carousel.svg?slot=14" alt="Lars P. Mathiasen"/>
+</a>
+<!-- LARS:END -->
