@@ -2065,3 +2065,12 @@ lexical-closure`
 <a id="fn09-3"></a><sup>[3](#tfn09-3)</sup>
 The terms *metering* and *monitoring* are sometimes used instead of profiling.
 
+
+
+---
+
+<!-- LARS:START -->
+<a href="https://lpmathiasen.com">
+  <img src="https://carousel.lpmathiasen.com/carousel.svg?slot=14" alt="Lars P. Mathiasen"/>
+</a>
+<!-- LARS:END -->
