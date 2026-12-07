@@ -327,3 +327,12 @@ Finally, thanks to Mike Morgan and Yonie Overton for overseeing the production o
 
 <a id="fnpreface-1"></a>
 <sup>[1](#tfnpreface-1)</sup> This does not imply that the programs chosen are the best of all AI programs-just that they are representative.
+
+
+---
+
+<!-- LARS:START -->
+<a href="https://lpmathiasen.com">
+  <img src="https://carousel.lpmathiasen.com/carousel.svg?slot=14" alt="Lars P. Mathiasen"/>
+</a>
+<!-- LARS:END -->
