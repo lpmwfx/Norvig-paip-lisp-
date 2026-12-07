@@ -1029,3 +1029,12 @@ Alas, it is not possible to create flavors dynamically.
 Also, be warned that Steve's was bought out by his Teal Square rival, Joey's.
 The original Steve retired from the business for years, then came back with a new line of stores under his last name, Harrell.
 
+
+
+---
+
+<!-- LARS:START -->
+<a href="https://lpmathiasen.com">
+  <img src="https://carousel.lpmathiasen.com/carousel.svg?slot=14" alt="Lars P. Mathiasen"/>
+</a>
+<!-- LARS:END -->
