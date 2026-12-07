@@ -1974,3 +1974,12 @@ The definition of `prolog-trace` is:
     (values seen-once seen-more))
     (t (values (cons tree seen-once) seen-more))))
 ```
+
+
+---
+
+<!-- LARS:START -->
+<a href="https://lpmathiasen.com">
+  <img src="https://carousel.lpmathiasen.com/carousel.svg?slot=14" alt="Lars P. Mathiasen"/>
+</a>
+<!-- LARS:END -->
