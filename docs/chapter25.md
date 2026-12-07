@@ -1281,3 +1281,12 @@ Now you know why.
 
 <a id="fn25-3"></a><sup>[3](#tfn25-3)</sup>
 def struct forms are put here because they may create inline functions.
+
+
+---
+
+<!-- LARS:START -->
+<a href="https://lpmathiasen.com">
+  <img src="https://carousel.lpmathiasen.com/carousel.svg?slot=14" alt="Lars P. Mathiasen"/>
+</a>
+<!-- LARS:END -->
