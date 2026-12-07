@@ -23,3 +23,12 @@ Steps and software used:
 * I used [Scantailor Advanced](https://github.com/4lex4/scantailor-advanced) ([in Docker](https://github.com/ryanfb/docker_scantailor)) to deskew the pages and render the pages as 300dpi black and white (1-bit) tiffs - 30 megabytes
 * [tiff2pdf](http://www.libtiff.org/man/tiff2pdf.1.html) and [pdfunite](https://manpages.debian.org/testing/poppler-utils/pdfunite.1.en.html): turn those many tiffs into one pdf
 * [OCRmyPDF](https://ocrmypdf.readthedocs.io/en/latest/): OCR with Tesseract, add title and author to the pdf, apply lossless JBIG2 compression - 24 megabytes
+
+
+---
+
+<!-- LARS:START -->
+<a href="https://lpmathiasen.com">
+  <img src="https://carousel.lpmathiasen.com/carousel.svg?slot=14" alt="Lars P. Mathiasen"/>
+</a>
+<!-- LARS:END -->
